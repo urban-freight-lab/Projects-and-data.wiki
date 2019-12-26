@@ -10,7 +10,7 @@ Task2b_DATABASE.xlsx
 | STREET | Infrastructure access point located on street. Name of the street from which the facility access is located. Infrastructure access point located on alleyway. Name of the street closest to where the facility access is located |
 | ROAD_TYP | Type of public road for vehicles from where the facility may be accessed. <br> **Street**: infrastructure access point is accessible from a street. <br> **Alleyway**: infrastructure access point is accessible from an alleyway. <br> **One way alleyway**: infrastructure access point is accessible from alleyway with sign indicating one-way vehicular flow. |
 | ALLEY_DIR | Traffic direction of one-way alleyway. Otherwise, “NA”. |
-| INF_TYPE |  |
-| CLEARANCE |  |
+| INF_TYPE | Type of freight infrastructure See Definitions in original metadata file for a further description of the categories of this variable. |
+| CLEARANCE | **Loading bay entrance/exit**: Clearance of vehicle entrance was collected from clearance signs at the location or it was measured as the vertical distance between the ground and upper inside border of the vehicle entrance. <br> **Exterior loading dock**: In the case of covered loading docks with loading platforms out of the exterior walls of the building, clearance is measured as the smallest vertical distance between the ground and the structure covering the loading platform. <br> **Exterior loading zone**: In the case of covered exterior loading zones, clearance is measured as the smallest vertical distance between the ground and the structure covering the loading zone. |
 | DOOR_WIDTH |  |
 | VH_ACC_TYP |  |

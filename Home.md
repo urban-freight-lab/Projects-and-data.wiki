@@ -1,11 +1,11 @@
 Projects table
 
-| Project name | Project code | Description | Contact |
+| Project name | Project code | Description |
 |--|--|--|--|
-|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project)||||
-|Alleys||||
-|Cordon||||
-|FAT lane||||
+|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project)| LB | Location and features of freight private infrastructure based on infrastructure and carrier surveys |
+|Alleys|||
+|Cordon|||
+|FAT lane|||
 
 
 

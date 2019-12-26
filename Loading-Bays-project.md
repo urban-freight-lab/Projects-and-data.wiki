@@ -1,7 +1,7 @@
 Loading Bays project - files table
 
 | file name | Description |
-|--|--|--|--|
+|--|--|
 | Task2b_DATABASE.xlsx |  |
 | Task2b_stateplane.shp |  |
 | Task2b_METADATA | original metadata file |

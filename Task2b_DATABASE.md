@@ -3,8 +3,8 @@ Task2b_DATABASE.xlsx
 |Attribute| Description|
 |--|--|
 | KEY_ID | Freight infrastructure ID |
-| POINT_X | X coordinate of the infrastructure access point from GIS coordinates. <br> Projected Coordinate System: NAD_1983_HARN_StatePlane_Washington_North_FIPS_4601_Feet <br> 10 ft. accuracy. In linear feet calculated with ArcGIS  |
-| POINT_Y | Y coordinate of the infrastructure access point from GIS coordinates. Projected Coordinate System: NAD_1983_HARN_StatePlane_Washington_North_FIPS_4601_Feet. Accuracy: 10 ft. In linear feet calculated with ArcGIS  |
+| POINT_X | X coordinate of the infrastructure access point from GIS coordinates. <br> Projected Coordinate System: NAD_1983_HARN_StatePlane_Washington_North_FIPS_4601_Feet <br> Accuracy10 ft. In linear feet calculated with ArcGIS  |
+| POINT_Y | Y coordinate of the infrastructure access point from GIS coordinates. <br> Projected Coordinate System: NAD_1983_HARN_StatePlane_Washington_North_FIPS_4601_Feet <br>  Accuracy: 10 ft. In linear feet calculated with ArcGIS  |
 | LONGITUDE | Longitude of the infrastructure access point from GIS coordinates. World Geodetic System: System: GCS_WGS_1984. Accuracy 10 ft. In decimal degrees calculated with ArcGIS |
 | LATITUDE | Latitude of the infrastructure access point from GIS coordinates. World Geodetic System: System: GCS_WGS_1984. Accuracy 10 ft. In decimal degrees calculated with ArcGIS |
 | STREET | Infrastructure access point located on street. Name of the street from which the facility access is located. Infrastructure access point located on alleyway. Name of the street closest to where the facility access is located |

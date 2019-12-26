@@ -9,7 +9,7 @@ Task2b_DATABASE.xlsx
 | LATITUDE | Latitude of the infrastructure access point from GIS coordinates. World Geodetic System: System: GCS_WGS_1984. Accuracy 10 ft. In decimal degrees calculated with ArcGIS |
 | STREET | Infrastructure access point located on street. Name of the street from which the facility access is located. Infrastructure access point located on alleyway. Name of the street closest to where the facility access is located |
 | ROAD_TYP | Type of public road for vehicles from where the facility may be accessed. <br> **Street**: infrastructure access point is accessible from a street. 
- <br> **Alleyway**: infrastructure access point is accessible from an alleyway. <br> **One way alleyway**: infrastructure access point is accessible from alleyway with sign indicating one-way vehicular flow. |
+ <br>**Alleyway**: infrastructure access point is accessible from an alleyway. <br>**One way alleyway**: infrastructure access point is accessible from alleyway with sign indicating one-way vehicular flow. |
 |  |  |
 |  |  |
 |  |  |

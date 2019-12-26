@@ -1,7 +1,7 @@
 Projects table
 
 | Project name | Project code | Description |
-|--|--|--|--|
+|--|--|--|
 |[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project)| LB | Location and features of freight private infrastructure based on infrastructure and carrier surveys |
 |Alleys|||
 |Cordon|||

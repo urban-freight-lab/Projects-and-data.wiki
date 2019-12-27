@@ -1,4 +1,4 @@
-alley inventory table
+Alley inventory table
 
 |Attribute|Description|
 |--|--|

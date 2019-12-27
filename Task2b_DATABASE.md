@@ -14,3 +14,16 @@ Task2b_DATABASE.xlsx
 | CLEARANCE | In feet. <br> **Loading bay entrance/exit**: Clearance of vehicle entrance was collected from clearance signs at the location or it was measured as the vertical distance between the ground and upper inside border of the vehicle entrance. <br> **Exterior loading dock**: In the case of covered loading docks with loading platforms out of the exterior walls of the building, clearance is measured as the smallest vertical distance between the ground and the structure covering the loading platform. <br> **Exterior loading zone**: In the case of covered exterior loading zones, clearance is measured as the smallest vertical distance between the ground and the structure covering the loading zone. |
 | DOOR_WIDTH | In feet. <br> Loading bay entrance/exit: The width is the measure door width of the vehicle entrance/exit. Otherwise “NA”. |
 | VH_ACC_TYP | Loading bay entrance/exit: The type of vehicle access. Otherwise, “NA” |
+| ENTR_ANGLE |  |
+| EXIT_ANGLE |  |
+| ENTR_ID |  |
+| EN_MANEUVR |  |
+| ACC_SEC |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |

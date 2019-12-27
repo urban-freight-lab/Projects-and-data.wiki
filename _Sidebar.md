@@ -23,8 +23,8 @@
 
 <details>
   <summary> <a name="Cordon"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Cordon-project">Cordon project</a> </summary>
-           <a name="Task2b_DATABASE"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Task2b_DATABASE">Task2b_DATABASE</a> <br>
-           <a name="TO2Task1_DATABASE"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/TO2Task1_DATABASE">TO2Task1_DATABASE</a>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Gateway-table">gateways and vehicles database</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Cordon-counts">Cordon counts</a>
 </details>
 
 <details>

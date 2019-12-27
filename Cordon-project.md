@@ -11,6 +11,6 @@ Video processing: November 2018 - June 2019
 |--|--|
 |[Gateway _ Vehicle Database_Final_06_10](https://github.com/urban-freight-lab/Projects-and-data/wiki/Gateway-table)||
 |TO#5 _Ramps_Video_Notes_(Missing_or_Panning)||
-|TO#5_Detailed_Vehicle_s Category_Final_06_10||
+|TO#5_Detailed_Vehicle_s Category_Final_06_10| Detailed description of vehicle classification|
 |TO#5_Metadata_Final_06_10|Original metadata file|
 |[Counts]()||

@@ -16,7 +16,7 @@ traffic direction of the street closest to the reference end point.|
 |AP_WTH_RF | In feet. f TY_ED_RF = “Access Point”,  Apron width of the reference end point. |
 |AP_LEN_RF | In feet. If TY_ED_RF = “Access Point”,  Length from the curb to the reference end point. |
 |ONE_WY_ALY | Indicates if the alley has a one-way traffic direction. The indication may be vertical signs or pavement markings. |
-|ALLEY_DIR | 1 = North  <br> 2 = South <br> 3 = East <br> 4 = West <br> 5 = Northeast <br> 6 = Northwest <br> 7 = Southeast <br> 8 = Southwest <br> If ONE_WY_ALY = “yes”,  Traffic direction of the one-way alley.|
+|ALLEY_DIR | 1 = North  <br> 2 = South <br> 3 = East <br> 4 = West <br> 5 = Northeast <br> 6 = Northwest <br> 7 = Southeast <br> 8 = Southwest <br> If ONE_WY_ALY = “yes”, Traffic direction of the one-way alley.|
 |BLOCKED | 1 = Construction <br> 2 = Gate <br> 3 = Blocked by a truck <br> 4 = Other  <br> Type of obstruction that impeded measuring inside the alley.|
 |ALY_WTH_RF | In feet . Width of the reference end point measure as the narrowest width within 30ft of the alley. |
 |SIGN_RES | Indicates the existence of a sign restricting the alley usage.  |

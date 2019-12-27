@@ -10,8 +10,7 @@ alley inventory table
 |LONG_ ED_RF | In decimal degrees calculated with ArcGIS. GIS Longitude of the reference end point. World Geodetic System: System: GCS_WGS_1984 |
 |LAT_ ED_RF | In decimal degrees calculated with ArcGIS. GIS latitude of the reference end point. World Geodetic System: System: GCS_WGS_1984 |
 |STREET_RF | If TY_ED_RF = “Intersection with another alley” or “Access Point”, name of the street closest to the reference end point. |
-|ST_WYRF | 1 = One-way street <br> 2 = Two-way street <br> If TY_ED_RF = “Access Point”, 
-traffic direction of the street closest to the reference end point.|
+|ST_WYRF | 1 = One-way street <br> 2 = Two-way street <br> If TY_ED_RF = “Access Point”, traffic direction of the street closest to the reference end point.|
 |AP_SLPE_RF | In decimal degrees. If TY_ED_RF = “Access Point”,  cross slope of the apron of the reference end point.|
 |AP_WTH_RF | In feet. f TY_ED_RF = “Access Point”,  Apron width of the reference end point. |
 |AP_LEN_RF | In feet. If TY_ED_RF = “Access Point”,  Length from the curb to the reference end point. |

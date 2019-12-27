@@ -12,7 +12,7 @@ Last update: September 2019
 
 | File name |Description|
 |--|--|
-|[fatlane_counts]()| counts|
+|[fatlane_counts](https://github.com/urban-freight-lab/Projects-and-data/wiki/FAT-lane-counts)| counts|
 |fatlane metadata| original metadata file|
 
 

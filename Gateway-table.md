@@ -1,3 +1,5 @@
+#### Gateway database
+
 | Attribute| Description| 
 |--|--| 
 | GATE_ID| Gateway’s unique identifier. | 
@@ -9,3 +11,8 @@
 | VIDEO_DATE | Date interval when the video was collected. | 
 | COR_LINES| Leg(s) crossed by the cordon boundary. | 
 | DAYS_COLL| Days of the week when the video was recorded. | 
+
+#### Vehicle database
+
+
+

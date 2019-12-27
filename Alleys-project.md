@@ -7,9 +7,9 @@ Location, features and pictures of alleys and its driveways; parking facilities;
 |[Main_Private_Entrances.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Building-may-entrances-table)||
 |[Narrower_Points_Sections.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Narrower-points-table)||
 |[Not_existing_KC_Alleys](https://github.com/urban-freight-lab/Projects-and-data/wiki/Non-existing-King-County-alleys-table)||
-|[Parking.xls]()||
-|TO4TASK2_3_METADATA.docx||
-|PICTURE_DATABASE| Original metadata file|
+|[Parking.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Parking-facility-access-table)||
+|TO4TASK2_3_METADATA.docx| original metadata file |
+|[PICTURE_DATABASE]()| All pictures in JPG format collected in the field for each alley |
 
 #### Addendum
 

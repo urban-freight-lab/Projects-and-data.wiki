@@ -19,11 +19,9 @@ Task2b_DATABASE.xlsx
 | ENTR_ID | For VH_ACC_TYP = Exit: FAP_ID of the corresponding loading bay entrance/exit. Otherwise, “NA”  |
 | EN_MANEUVR | For VH_ACC_TYP = Entrance and VH_ACC_TYP = Entrance and exit: Entrance manoeuvrability of trucks to enter loading bay. Otherwise, “NA”. |
 | ACC_SEC | Type of security measure used to access the facility. <br> Access code: keypad in which code must be inputted to access facility. <br> Personal interaction: access to facility granted via interaction with a gatekeeper such as a guard or receptionist. <br> No barrier: no barriers to access facility |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| SPACES | Total Number of Truck Spaces |
+| SPACES_LD | Number of Truck Spaces with Loading Dock |
+| DOCK_LEV | For FAP_ID = Loading bay or FAP_ID = loading dock: Indicates the presences or not of a dock leveler. Otherwise, “NA”  |
+| DOCK_HEIGHT  | In feet. For FAP_ID = Loading bay or FAP_ID = loading dock: the height of loading dock platform. Otherwise, “NA”. |
+| OBSERV | Specific observation about the location |
+

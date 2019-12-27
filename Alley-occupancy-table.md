@@ -1,4 +1,4 @@
-|Attribute|Descriprion|
+|Attribute|Description|
 |--|--|
 |Day||
 |Alley||

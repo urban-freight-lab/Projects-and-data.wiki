@@ -8,7 +8,7 @@ Location, features and pictures of private freight infrastructure based on infra
 | [TO2Task1_DATABASE.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/TO2Task1_DATABASE) | Capitol Hill, First Hill, Pike/Pine, 12th Ave, International District (West of I-5) |
 | TO2Task1_METADATA.docx | original metadata file for Task1 |
 | TO2Task1_stateplane.shp |  |
-| Picture_Database ||
+| [Picture_Database](https://github.com/urban-freight-lab/Projects-and-data/wiki/Picture_Database) ||
 
 
 

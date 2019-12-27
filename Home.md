@@ -1,4 +1,4 @@
-The following tables briefly describe some of the datasets generated for each project and their attributes. Datasets are stored in the UFL archive.
+The following tables briefly describe some of the datasets generated for each project and their attributes. Datasets are stored in the UFL archive. To request access contact ... .
 
 | Project name | Description | Contact | Cite as |
 |--|--|--|--|

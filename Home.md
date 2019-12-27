@@ -2,7 +2,7 @@ The following tables briefly describe some of the datasets generated for each pr
 
 | Project name | Description | Contact | Cite as |
 |--|--|--|--|
-|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project) | Location and features of freight private infrastructure based on infrastructure and carrier surveys |||
+|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project) | Freight loading and unloading private infrastructure |||
 |Alleys||||
 |Cordon||||
 |FAT lane||||

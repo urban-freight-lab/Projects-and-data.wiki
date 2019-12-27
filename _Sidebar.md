@@ -4,6 +4,7 @@
   <summary> <a name="Loading Bays"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Loading-Bays-project">Loading Bays project</a> </summary>
            <a name="Task2b_DATABASE"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Task2b_DATABASE">Task2b_DATABASE</a> <br>
            <a name="TO2Task1_DATABASE"><a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/TO2Task1_DATABASE">TO2Task1_DATABASE</a>
+           <a name="Picture_Database"><a https://github.com/urban-freight-lab/Projects-and-data/wiki/Picture_Database">Picture_Database</a>
 </details>
 
 <details>

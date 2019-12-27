@@ -1,5 +1,9 @@
-The picture database related to the infrastructure database consists of a folder with all pictures in JPG format collected in the field for each infrastructure. The pictures in the database follow a naming system that allows identifying each of the pictures corresponding to each infrastructure. The JPG files are named as follows:
+The picture database related to the infrastructure database consists of a folder with all pictures in JPG format collected in the field for each infrastructure. The pictures in the database follow a naming system that allows identifying each of the pictures corresponding to each infrastructure. 
+
+The JPG files are named as follows:
+
 “Key ID of infrastructure_Variable name of the picture.jpg.”
+
 Key ID variable is described in Section 3 above and consist of an integer that serves as a unique identifier of each infrastructure in the database. Variable name of the picture refers to each of the possible variable names of type picture that relate to a specific feature of the infrastructure as described below.
 
 |Attribute name| Description|

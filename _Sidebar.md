@@ -10,15 +10,13 @@
 <details>
 <summary> <a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Alleys-project">Alleys project</a> </summary>
 <a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Alley_Inventory">Alley_Inventory</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a> <br>
-<a href="">aaa</a>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Driveways-table">Driveways</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Building-may-entrances-table">Main_Private_Entrances</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Narrower-points-table">Narrower_Points_Sections</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Non-existing-King-County-alleys-table">Not_existing_KC_Alleys</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Parking-facility-access-table">Parking</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Alley-occupancy-table">occupancy</a> <br>
+<a href="https://github.com/urban-freight-lab/Projects-and-data/wiki/Alley-picture-database">PICTURE_DATABASE</a>
 </details>
 
 

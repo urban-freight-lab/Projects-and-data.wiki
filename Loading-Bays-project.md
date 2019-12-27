@@ -11,7 +11,6 @@ Location, features and pictures of private freight infrastructure based on infra
 | Picture_Database ||
 
 
-[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project)
 
 
 

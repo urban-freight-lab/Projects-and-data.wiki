@@ -2,7 +2,7 @@ Location, features and pictures of alleys and its driveways; parking facilities;
 
 |File name|Description|
 |--|--|
-|[Alley_Inventory.xls]()||
+|[Alley_Inventory.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Alley_Inventory)||
 |[Driveways.xls]()||
 |[Main_Private_Entrances.xls]()||
 |[Narrower_Points_Sections.xls]()||

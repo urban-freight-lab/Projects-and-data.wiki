@@ -24,39 +24,32 @@ TO2Task1_DATABASE
 |TRKDR_WTH|If TRK_DOOR = “Yes,” width of vehicle door in case of limited information |
 | VH_ACC_TYP | If INF_TYP = “Internal loading bay access,” the type of vehicle access to the internal loading bay|
 |DR_ANGLE|If INF_TYP = “Internal loading bay access,” angle between a vector perpendicular to the internal loading bay door and towards the traffic flow outside the building and a vector parallel to the traffic flow. Angled refers to cases of Internal loading bays on bi-directional roads such as bi-directional alleyways, where the Internal loading bay door angle could be contrary or to traffic flow |
-|ENT_ID||
-|EXT_ID||
+|ENT_ID|If VH_ACC_TYP = “Exit,” KEY_ID of the corresponding Internal loading bay entrance|
+|EXT_ID|If VH_ACC_TYP = “Entrance,” KEY_ID of the respective  internal loading bay exit|
 | EN_MANEUVR | For VH_ACC_TYP = Entrance and VH_ACC_TYP = Entrance and exit: Entrance manoeuvrability of trucks to enter loading bay |
-|BAY_DOORS||
-|COVER||
-|COV_HIGHT||
-|CLEAR_SIGN||
+|BAY_DOORS|If INF_TYP = “Internal loading bay access,” number of doors for vehicles to access the internal loading bay and with of the same type as indicated in VH_ACC_TYP|
+|COVER|If INF_TYP is different to “Internal loading bay access,” indicates if the infrastructure is partially or entirely covered in the case of an infrastructure not enclosed within the exterior building walls (exterior loading area or exterior loading dock)|
+|COV_HIGHT|If COVER = “Yes,” a measure of minimum clearance between coverture and ground of parking space in the case of infrastructures different to Internal loading bays and covered|
+|CLEAR_SIGN|Indicates if there is any sign with maximum vertical clearance allowed to enter the infrastructure|
 | CLEARANCE | In feet. If CLEAR_SIGN = “Yes,” maximum vertical clearance allowed to enter infrastructure as indicated in clearance sign |
-|DR_HIGHT1||
-|DR_WIDTH1||
-|CL_DIF_YN1||
-|DR_CLEAR1||
-|DR_HIGHT2||
-|DR_WIDTH2||
-|CL_DIF_YN2||
-|DR_CLEAR2||
-|DR_HIGHT3||
-|DR_WIDTH3||
-|CL_DIF_YN3||
-|DR_CLEAR3||
-|||
-|||
-|||
-|||
-
-
-
-| DOOR_WIDTH | In feet. <br> Loading bay entrance/exit: The width is the measure door width of the vehicle entrance/exit. Otherwise “NA”. |
-| ENTR_ANGLE | Loading bay entrance/exit with: <br> <ul><li>VH_ACC_TYP = Entrance: Entrance angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from which the infrastructure is accessed.</li><li> VH_ACC_TYP = Entrance same as exit: Entrance angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from which the infrastructure is accessed. </li></ul> Exterior loading dock: Angle refers to the angle between a vector perpendicular to the plane of the loading dock platform towards the traffic flow and a vector parallel to the traffic flow.  <br> ENTR_ANGLE = Angled refers to facilities on bi-directional alleyways, where the entrance angle could be contrary or to traffic flow.  <br> Otherwise, “NA”.|
-| EXIT_ANGLE | For VH_ACC_TYP = Exit: exit angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from where the vehicle exits the infrastructure.  <br> Angled refers to facilities on bi-directional alleyways, where the entrance angle could be contrary or to traffic flow. Otherwise, “NA”. |
-| ENTR_ID | For VH_ACC_TYP = Exit: FAP_ID of the corresponding loading bay entrance/exit. Otherwise, “NA”  |
-| SPACES | Total Number of Truck Spaces |
-| SPACES_LD | Number of Truck Spaces with Loading Dock |
-| DOCK_LEV | For FAP_ID = Loading bay or FAP_ID = loading dock: Indicates the presences or not of a dock leveler. Otherwise, “NA”  |
-| DOCK_HEIGHT  | In feet. For FAP_ID = Loading bay or FAP_ID = loading dock: the height of loading dock platform. Otherwise, “NA”. |
-| OBSERV | Specific observation about the location |
+|DR_HIGHT1|In feet. If BAY_DOORS = 1,  height of door of Internal loading bay. If BAY_DOORS > 1, height of door 1 of Internal loading bay|
+|DR_WIDTH1|In feet. If BAY_DOORS = 1, width of door 1 of Internal loading bay. If BAY_DOORS > 1, width of door 1 of Internal loading bay|
+|CL_DIF_YN1|If BAY_DOORS > 1 AND CLEAR_SIGN = “Yes,” indicates if there is a clearance sign specific to door 1 and different to the clearance sign of the infrastructure as collected in variable CLEARANCE|
+|DR_CLEAR1|If CL_DIF_YN1 = “Yes,” maximum vertical clearance allowed at door 1 as indicated in clearance sign unique to this door|
+|DR_HIGHT2|BAY_DOORS > 1, height of door 2 of Internal loading bay|
+|DR_WIDTH2|BAY_DOORS > 1, width of door 2 of Internal loading bay|
+|CL_DIF_YN2|if BAY_DOORS > 1 AND CLEAR_SIGN = “Yes,” indicates if there is a clearance sign specific to door 2 and different to the clearance sign of the infrastructure as collected in variable CLEARANCE|
+|DR_CLEAR2|If CL_DIF_YN2 = “Yes,” maximum vertical clearance allowed at door 2 as indicated in clearance sign specific to this door|
+|DR_HIGHT3|If BAY_DOORS > 2, height of door 3 of Internal loading bay|
+|DR_WIDTH3|If BAY_DOORS > 2, width of door 3 of Internal loading bay|
+|CL_DIF_YN3|If BAY_DOORS > 2 AND CLEAR_SIGN = “Yes,” indicates if there is a clearance sign specific to door 3 and different to the clearance sign of the infrastructure as collected in variable CLEARANCE|
+|DR_CLEAR3|If CL_DIF_YN3 = “Yes,” maximum vertical clearance allowed at door 3 as indicated in clearance sign specific to this door|
+|DOCK|If INF_TPY is different to “Undefined,” indicates the presence or not of a dock|
+|SPACES|If INF_TPYE is different to “Undefined,” total number of truck spaces including those with loading dock in the case that DOCK = “Yes”, and without loading dock|
+|DK_ANGLE|If INF_TPYE = “Exterior loading dock,” the angle between a vector perpendicular to the dock and towards the traffic flow outside the building and a vector parallel to the traffic flow. Angled refers to cases of exterior loading docks on bi-directional roads such as bi-directional alleyways, where the dock angle could be contrary or to traffic flow|
+|IN_PLAT|If INF_TPYE = “Exterior loading dock” indicates if the exterior loading dock has the platform inside exterior building walls|
+|SPACES_LD|If DOCK = “Yes”  number of truck spaces with loading dock|
+|DOCK_HEIGHT |If DOCK = “Yes,”  indicates the fixed height of loading dock platform|
+|DOCK_LEV|If DOCK = “Yes,”  indicates the presence or not of a dock leveler|
+|DCK_DRS|If IN_PLAT = “Yes,”  number of exterior loading docks with platform inside exterior building walls and next to the one surveyed|
+|BLDG_ADDR|If INF_TYPE = “Undefined” OR “Not an internal loading bay,” indicates the address of the building|

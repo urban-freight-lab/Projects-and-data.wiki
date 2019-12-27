@@ -1,1 +1,24 @@
-Alleys
+Location, features and pictures of alleys and its driveways; parking facilities; building main entrances; and narrower points and sections.
+
+|File name|Description|
+|--|--|
+|[Alley_Inventory.xls]()||
+|[Driveways.xls]()||
+|[Main_Private_Entrances.xls]()||
+|[Narrower_Points_Sections.xls]()||
+|[Not_existing_KC_Alleys]()||
+|[Parking.xls]()||
+|TO4TASK2_3_METADATA.docx||
+|PICTURE_DATABASE| Original metadata file|
+
+#### Addendum
+
+|File name|Description|
+|--|--|
+|||
+|||
+|||
+|||
+|||
+|||
+|||

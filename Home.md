@@ -2,7 +2,7 @@ The following tables briefly describe some of the datasets generated for each pr
 
 | Project name | Description | Contact | Cite as |
 |--|--|--|--|
-|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project) | Freight loading and unloading private infrastructure |||
+|[Loading Bays](https://github.com/urban-freight-lab/project-1/wiki/Loading-Bays-project) | Freight loading/unloading private infrastructure inventory |||
 |[Alleys](https://github.com/urban-freight-lab/Projects-and-data/wiki/Alleys-project)|Inventory of alleys in One Center City|||
 |[Cordon](https://github.com/urban-freight-lab/Projects-and-data/wiki/Cordon-project)|Seattle’s Greater Downtown Area Vehicle Cordon Study |||
 |[FAT lane](https://github.com/urban-freight-lab/Projects-and-data/wiki/FAT-lane-project)|Freight And Transit (FAT) lane study|||

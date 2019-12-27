@@ -15,10 +15,10 @@ Task2b_DATABASE.xlsx
 | DOOR_WIDTH | In feet. <br> Loading bay entrance/exit: The width is the measure door width of the vehicle entrance/exit. Otherwise “NA”. |
 | VH_ACC_TYP | Loading bay entrance/exit: The type of vehicle access. Otherwise, “NA” |
 | ENTR_ANGLE | Loading bay entrance/exit with: <br> <ul><li>VH_ACC_TYP = Entrance: Entrance angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from which the infrastructure is accessed.</li><li> VH_ACC_TYP = Entrance same as exit: Entrance angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from which the infrastructure is accessed. </li></ul> Exterior loading dock: Angle refers to the angle between a vector perpendicular to the plane of the loading dock platform towards the traffic flow and a vector parallel to the traffic flow.  <br> ENTR_ANGLE = Angled refers to facilities on bi-directional alleyways, where the entrance angle could be contrary or to traffic flow.  <br> Otherwise, “NA”.|
-| EXIT_ANGLE |  |
-| ENTR_ID |  |
-| EN_MANEUVR |  |
-| ACC_SEC |  |
+| EXIT_ANGLE | For VH_ACC_TYP = Exit: exit angle refers to the angle between a vector perpendicular to the entrance towards the traffic flow outside the building and a vector parallel to the traffic flow from where the vehicle exits the infrastructure.  <br> Angled refers to facilities on bi-directional alleyways, where the entrance angle could be contrary or to traffic flow. Otherwise, “NA”. |
+| ENTR_ID | For VH_ACC_TYP = Exit: FAP_ID of the corresponding loading bay entrance/exit. Otherwise, “NA”  |
+| EN_MANEUVR | For VH_ACC_TYP = Entrance and VH_ACC_TYP = Entrance and exit: Entrance manoeuvrability of trucks to enter loading bay. Otherwise, “NA”. |
+| ACC_SEC | Type of security measure used to access the facility. <br> Access code: keypad in which code must be inputted to access facility. <br> Personal interaction: access to facility granted via interaction with a gatekeeper such as a guard or receptionist. <br> No barrier: no barriers to access facility |
 |  |  |
 |  |  |
 |  |  |

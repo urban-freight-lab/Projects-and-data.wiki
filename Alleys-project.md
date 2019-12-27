@@ -5,7 +5,7 @@ Location, features and pictures of alleys and its driveways; parking facilities;
 |[Alley_Inventory.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Alley_Inventory)||
 |[Driveways.xls]()||
 |[Main_Private_Entrances.xls]()||
-|[Narrower_Points_Sections.xls]()||
+|[Narrower_Points_Sections.xls](https://github.com/urban-freight-lab/Projects-and-data/wiki/Narrower-points-table)||
 |[Not_existing_KC_Alleys]()||
 |[Parking.xls]()||
 |TO4TASK2_3_METADATA.docx||
